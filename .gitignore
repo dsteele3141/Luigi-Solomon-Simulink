@@ -1,0 +1,28 @@
+# ============================================================
+# GitHub upload exclusions
+# Only 00_manuscript-code/ and README.md are published
+# ============================================================
+
+# Project folders not for public upload
+01_Matlab-code/
+02-backup/
+00_Manuscript/
+
+# Claude AI assistant files
+CLAUDE.md
+.claude/
+
+# Windows system files
+desktop.ini
+Thumbs.db
+ehthumbs.db
+
+# macOS system files
+.DS_Store
+
+# MATLAB temporary and generated files
+*.asv
+*.m~
+slprj/
+*.slxc
+*.mex*
