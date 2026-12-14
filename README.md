@@ -1,7 +1,7 @@
 # Homeostatic Control System Modelling of Melancholia and Bipolar Illness
 
 **Manfredi, Liu & Steele — University of Dundee, School of Medicine**
-*Submitted to Cognitive Neurodynamics (Report format, R24) — under review*
+Code for: Manfredi L, Liu X, Steele JD (2026). **Cognitive neurodynamics of affective disorders.** *Cognitive Neurodynamics* 20(1):144. [doi:10.1007/s11571-026-10507-2](https://doi.org/10.1007/s11571-026-10507-2) (open access, CC BY 4.0). Also on [Discovery, University of Dundee](https://discovery.dundee.ac.uk/en/publications/cognitive-neurodynamics-of-affective-disorders/).
 
 ---
 
@@ -83,52 +83,11 @@ The key insight for bipolar is that **oscillation lives in parameter space acros
 ## Repository Structure
 
 ```
-Luigi-Solomon-Simulink/
-│
-├── 00_manuscript-code/          # Simulink models as used for the submitted manuscript
-│   ├── FinalModels.slx          # Primary model — all four regimes (Jul 2025)
-│   ├── FinalModels2024a.slx     # MATLAB 2024a compatible version (Jul 2025)
-│   ├── PIDmodel.slx             # PID variant (Jan 2025)
-│   └── PIDmodel_R03.mdl        # Readable XML version — minute-scale health model
-│
-├── 01_Matlab-code/
-│   └── generate_figures.m       # Pure MATLAB reimplementation — generates fig3 & fig4
-│
-├── 02-backup/                   # Earlier Simulink iterations and model development history
-│   ├── FinalModels.slx          # Working copies (Jul 2025)
-│   ├── FinalModels2024a.slx
-│   ├── PIDmodel.slx
-│   └── models 9 1 25/           # Jan 2025 model iterations
-│       ├── PIDmodel_R03.mdl     # Readable XML version — minute-scale model
-│       ├── PIDmodel_R02_Old.slx # Previous revision (had lookup table instability)
-│       ├── PIDmodel_R02_Old_O.slx
-│       ├── model.jpg            # Screenshot: PID subsystem internal structure
-│       ├── model old O.jpg      # Screenshot: top-level model (R02)
-│       ├── output.jpg           # Scope output: R03 (clean, stable)
-│       ├── outout old O.jpg     # Scope output: R02 (shows instability artefact)
-│       └── models.pdf           # Model diagrams
-│
-├── CLAUDE.md                    # AI assistant context file
-├── README.md                    # This file
-│
-└── 00_Manuscript/
-    ├── Supplementary_R04.docx            # LATEST supplementary (TD formalisation) — confirm upload
-    ├── 00_Cognitive Neurodynamics/       # Current submission (target journal)
-    │   ├── Manfredi_et_al_2025_R24.docx  # Main manuscript (latest)
-    │   ├── Supplementary_R03.docx        # Supplementary as submitted (confirm if R04 was uploaded)
-    │   ├── Cover_R03.docx                # Cover letter
-    │   ├── Fig 1.jpg                     # Solomon opponent-process theory diagram
-    │   ├── Fig 2.jpg                     # Clinical target trajectories (schematic)
-    │   ├── Fig 3.png                     # Block diagram + healthy model output
-    │   └── Fig 4.jpg                     # Illness simulation outputs
-    │
-    └── 02_conceptual/                # Reference and development materials
-        ├── Khoo book and code/       # Physiological control systems textbook + 29 Simulink models
-        ├── PDFs to get started/      # Foundational papers on Solomon, motivation, addiction
-        ├── Notes - Post exam Figures and Manuscript/  # Figure iterations and working docs
-        ├── PID Simulink model/       # PID development iterations
-        ├── Matlab model to get started/  # Introductory feedback loop example
-        └── early manuscript versions/    # Full revision history (R01–R25)
+00_manuscript-code/          # Simulink models used for the published paper
+├── FinalModels.slx          # Primary model — all four regimes (Jul 2025)
+├── FinalModels2024a.slx     # MATLAB 2024a compatible version (Jul 2025)
+├── PIDmodel.slx             # PID variant (Jan 2025)
+└── PIDmodel_R03.mdl         # Readable XML version — minute-scale health model
 ```
 
 ---
@@ -194,18 +153,23 @@ The published model. Implements the same feedforward architecture at month-to-ye
 - `FinalModels2024a.slx` for MATLAB 2024a compatibility
 - No additional toolboxes required beyond Simulink
 
-**MATLAB reimplementation** (`01_Matlab-code/generate_figures.m`):
-- Base MATLAB only — no Simulink, no additional toolboxes
-
 ---
 
-## Manuscript Status
+## Citation
 
-| Item | Status |
-|------|--------|
-| Target journal | Cognitive Neurodynamics |
-| Format | Report (≤2500 words, ≤200-word abstract, ≤30 refs, ≤4 display items) |
-| Current revision | R24 (Manfredi_et_al_2025_R24.docx) |
-| Submission | Confirmed — under review |
-| Supplementary submitted | R03 (confirm whether R04 with TD formalisation was uploaded) |
-| Previous target | Brain journal (redirected after review) |
+If you use these models, please cite:
+
+> Manfredi L, Liu X, Steele JD (2026). Cognitive neurodynamics of affective disorders. *Cognitive Neurodynamics*, 20(1), 144. https://doi.org/10.1007/s11571-026-10507-2
+
+```bibtex
+@article{Manfredi2026,
+  author  = {Manfredi, Luigi and Liu, Xinpeng and Steele, J. Douglas},
+  title   = {Cognitive neurodynamics of affective disorders},
+  journal = {Cognitive Neurodynamics},
+  year    = {2026},
+  volume  = {20},
+  number  = {1},
+  pages   = {144},
+  doi     = {10.1007/s11571-026-10507-2}
+}
+```
